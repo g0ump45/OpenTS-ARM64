@@ -67,7 +67,7 @@ Attach `ports/opentsa/opents.log`; the previous launch is retained as `opents.pr
 
 ## Building from source
 
-Use the corresponding **source archive attached to the same release or draft** as your ZIP. For v0.2.2 this is `OpenTS-ARM64-controls-20261212-r2-source.zip`. It includes the engine, build files and dependency notices; the default branch is not the source snapshot for this build.
+The latest source is on `main`. For an exact match to a particular release, use the source ZIP attached to that release.
 
 ## Support
 
